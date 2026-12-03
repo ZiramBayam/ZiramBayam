@@ -1,8 +1,14 @@
 ![ZiramBayam terminal with a pixel chicken beside the name Ramzi Alfito Rizky](assets/oozma-terminal.png)
 
-I’m **Ramzi Alfito Rizky** (OOZMA). I build web apps and prototypes around AI agents, blockchain, and IoT.
+I’m **Ramzi Alfito Rizky** (OOZMA), an undergraduate Information Technology student at **Universitas Gadjah Mada (UGM)**. I build web apps and prototypes for AI agents, blockchain applications, and IoT monitoring.
 
 [Portfolio](https://about-ramzi.vercel.app/) · [Résumé](https://about-ramzi.vercel.app/resume/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ramzialfitorizky) · [Email](mailto:ramzialfito32@gmail.com) · [X](https://x.com/alfitotifla) · [Instagram](https://instagram.com/rmz.ar)
+
+## Tech stack
+
+- **Frontend** · TypeScript, React, Next.js
+- **Backend & data** · Node.js, Express, Python, FastAPI, PostgreSQL
+- **Smart contracts** · Solidity, Rust (Soroban)
 
 <details>
 <summary><code>$ inspect chicken</code></summary>
