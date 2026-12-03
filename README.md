@@ -1,17 +1,23 @@
-<div align="center">
+![OOZMA terminal with a pixel chicken beside the name Ramzi Alfito Rizky](assets/oozma-terminal.png)
 
-# Ramzi Alfito Rizky
+I’m **Ramzi Alfito Rizky** (OOZMA). I build web apps and prototypes around AI agents, blockchain, and IoT.
 
-I go by **OOZMA**. I build web apps and prototypes for AI agents, blockchain applications, and IoT monitoring.
+[Portfolio](https://about-ramzi.vercel.app/) · [Résumé](https://about-ramzi.vercel.app/resume/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ramzialfitorizky) · [Email](mailto:ramzialfito32@gmail.com) · [X](https://x.com/alfitotifla) · [Instagram](https://instagram.com/rmz.ar)
 
-[Portfolio](https://about-ramzi.vercel.app/) · [Résumé](https://about-ramzi.vercel.app/resume/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ramzialfitorizky) · [Email](mailto:ramzialfito32@gmail.com)
+<details>
+<summary><code>$ inspect chicken</code></summary>
 
-[X](https://x.com/alfitotifla) · [Instagram](https://instagram.com/rmz.ar)
+```text
+role     code reviewer
+verdict  bawk
+```
 
-</div>
+</details>
 
 <!--
-README references
-- https://github.com/antfu/antfu — compact navigation.
-- https://github.com/drnecrotix/profile-readme — centered introduction, adapted from the public-domain template.
+Design references
+- https://github.com/kattni/kattni — a custom illustrated opener.
+- https://github.com/valthvn/animated-terminal-profile — a whoami terminal prompt as the visual frame.
+- https://github.com/timburgan/timburgan — an invitation to interact directly with the README.
+Terminal artwork and pixel chicken drawn for this profile.
 -->
