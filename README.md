@@ -1,4 +1,4 @@
-![OOZMA terminal with a pixel chicken beside the name Ramzi Alfito Rizky](assets/oozma-terminal.png)
+![ZiramBayam terminal with a pixel chicken beside the name Ramzi Alfito Rizky](assets/oozma-terminal.png)
 
 I’m **Ramzi Alfito Rizky** (OOZMA). I build web apps and prototypes around AI agents, blockchain, and IoT.
 
