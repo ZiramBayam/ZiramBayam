@@ -11,7 +11,7 @@
 
 ## About
 
-I’m **Ramzi Alfito Rizky** (**ZiramBayam**), an undergraduate Information Technology student at **Universitas Gadjah Mada (UGM)**. I build web apps and prototypes for AI agents, blockchain applications, and IoT monitoring.
+I’m **Ramzi**, an undergraduate Information Technology student at **Universitas Gadjah Mada (UGM)**. I build web apps and prototypes for AI agents, blockchain applications, and IoT monitoring.
 
 ## Tech stack
 
